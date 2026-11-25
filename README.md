@@ -8,6 +8,8 @@ curl -fsSL https://raw.githubusercontent.com/jasonericsiegel/pacekit-statusline/
 
 It copies one script to `~/.claude/pacekit/` and points Claude Code's status line setting at it ([read it first](install.sh)). Or inside Claude Code: `/plugin install pacekit --marketplace jasonericsiegel/pacekit-statusline`, then `/pacekit:setup`.
 
+See it in action at [jasoneric.com/pacekit-statusline](https://jasoneric.com/pacekit-statusline/).
+
 ![Pacekit's four lines under the Claude Code prompt. Line 1: the session title, Fix flaky checkout tests. Line 2: a yellow context bar at 45% of 1M, Opus 4.8 High, and a green flame with 48 minutes of cache left. Line 3: the 5-hour window, 72% used but green at 20% under pace four and a half hours in, and the weekly window, only 14% used but violet at double the safe pace eleven hours in. Line 4: the session name, the acme-web worktree with its services/billing folder, and the main branch.](screenshots/hero.png)
 
 ## Key features
