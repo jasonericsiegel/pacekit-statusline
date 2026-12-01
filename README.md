@@ -148,6 +148,12 @@ Claude Code doesn't update plugins from this marketplace on its own until you tu
 curl -fsSL https://raw.githubusercontent.com/jasonericsiegel/pacekit-statusline/main/install.sh | bash
 ```
 
+If you have Node.js and npm, you can also run:
+
+```sh
+npx pacekit-statusline
+```
+
 The installer copies `statusline.sh` to `~/.claude/pacekit/` and points the `statusLine` setting in `~/.claude/settings.json` at it, keeping your other settings. If you already had a status line, it saves it, so uninstalling brings it back. Run the same command again to update.
 
 To read the installer before it runs:

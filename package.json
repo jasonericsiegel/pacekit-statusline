@@ -1,0 +1,14 @@
+{
+  "name": "pacekit-statusline",
+  "version": "1.1.0",
+  "description": "A Claude Code status line for rate-limit pace, context use, and prompt-cache timing.",
+  "bin": "./cli.cjs",
+  "files": ["install.sh", "statusline.sh"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jasonericsiegel/pacekit-statusline.git"
+  },
+  "homepage": "https://github.com/jasonericsiegel/pacekit-statusline#readme",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude", "statusline", "status-line", "rate-limit", "context-window", "prompt-cache"]
+}
